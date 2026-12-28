@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T14:13:15.751851Z",
+    "generated_at": "2026-12-28T15:34:21.693026Z",
     "upcoming_count": 12,
     "event_count": 85,
     "total_count": 97,
-    "next_update": "2026-12-28",
+    "next_update": "2027-01-04",
     "sources": [
       "rawg",
       "igdb",
@@ -2240,7 +2240,7 @@
             "Co-op",
             "Crafting"
           ],
-          "peak_ccu": 81690,
+          "peak_ccu": 76307,
           "owners": 75000000
         },
         {
@@ -2286,7 +2286,7 @@
             "Action RPG",
             "Open World"
           ],
-          "peak_ccu": 43626,
+          "peak_ccu": 49641,
           "owners": 35000000
         },
         {
@@ -2296,8 +2296,8 @@
             "Open World",
             "Adventure"
           ],
-          "peak_ccu": 17765,
-          "owners": 15000000
+          "peak_ccu": 0,
+          "owners": 0
         },
         {
           "title": "Sons of the Forest",
@@ -2307,7 +2307,7 @@
             "Open World",
             "Co-op"
           ],
-          "peak_ccu": 28860,
+          "peak_ccu": 34060,
           "owners": 15000000
         },
         {
@@ -2318,8 +2318,8 @@
             "Action",
             "Multiplayer"
           ],
-          "peak_ccu": 0,
-          "owners": 0
+          "peak_ccu": 44998,
+          "owners": 35000000
         }
       ]
     },
@@ -2343,7 +2343,7 @@
             "Action",
             "Survival Horror"
           ],
-          "peak_ccu": 15870,
+          "peak_ccu": 16122,
           "owners": 15000000
         },
         {
@@ -2399,7 +2399,7 @@
             "Action",
             "Co-op"
           ],
-          "peak_ccu": 21301,
+          "peak_ccu": 24054,
           "owners": 15000000
         }
       ]
@@ -2436,7 +2436,7 @@
             "Multiplayer",
             "Asymmetric"
           ],
-          "peak_ccu": 55581,
+          "peak_ccu": 59836,
           "owners": 15000000
         }
       ]
@@ -2549,7 +2549,7 @@
             "Fantasy",
             "Story Rich"
           ],
-          "peak_ccu": 54324,
+          "peak_ccu": 63888,
           "owners": 35000000
         },
         {
@@ -2779,7 +2779,7 @@
             "Strategy",
             "Simulation"
           ],
-          "peak_ccu": 10689,
+          "peak_ccu": 10089,
           "owners": 7500000
         },
         {
@@ -2894,7 +2894,7 @@
             "Indie",
             "Survival"
           ],
-          "peak_ccu": 5096,
+          "peak_ccu": 6232,
           "owners": 15000000
         },
         {
